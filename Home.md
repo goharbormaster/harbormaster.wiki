@@ -18,6 +18,7 @@ How-to guides for every HarborMaster feature. Start with
 - [Cluster Management](Cluster-Management)
 - [Creating a Cluster](Creating-a-Cluster)
 - [Cluster Settings](Cluster-Settings)
+- [Structure](Structure)
 - [Node Management](Node-Management)
 - [Node Autoscaling](Node-Autoscaling)
 - [Blueprints](Blueprints)

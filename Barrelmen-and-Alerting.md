@@ -39,11 +39,19 @@ action, error text.
 ## What generates alerts
 
 - Job lifecycle (started, completed, failed, cancelled)
-- Cluster imported/deleted/degraded
-- App install/uninstall results
+- Cluster imported/deleted/degraded/recovered, power on/off, settings saved
+- App install/update/uninstall results (`app.installed`,
+  `app.install-failed`, `app.updated`, `app.uninstalled`)
+- Node actions (cordon, uncordon, drain, remove)
 - Autoscaler scale events
-- Vulnerability scan completion
+- Vulnerability and Pluto scan completion
 - TLS certificate nearing expiry (warning/critical at configured days)
+- Administration: users, groups, API tokens, Quartermaster credentials,
+  settings and directory group mapping
+- Failed sign-ins and lockouts (`auth.login-failed`, `auth.locked-out`)
+- Barrelman delivery failures (`barrelman.delivery-failed`)
+- Drydock/barrelman plugin installs and removals, bare-metal host changes,
+  domain records
 
 ## Delivery behavior
 
